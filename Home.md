@@ -18,6 +18,7 @@ Currently, for almost every page in a standard WordPress dashboard, the WPTV plu
 Currently the WPTV team is working on several aspects of this project with the eventual goal of this plugin being at least incredibly useful to many beginners to WordPress and at most a possible [feature plugin candidate](https://make.wordpress.org/core/features-as-plugins/) for a future release of WordPress.
 
 Here is a list of the current components to this project which are being actively worked on:
+
 1. The code. In order to be useful and effective, this plugin needs some technical love. Improving the performance, accounting for language settings, finding the ideal placement of content, tweaking the UI, etc. are all being discussed and worked on.
 
 1. Identifying existing WPTV content which would be useful to WP beginners and tagging/categorizing appropriately.
@@ -31,6 +32,7 @@ Here is a list of the current components to this project which are being activel
 ### How can I help?
 
 You're awesome! We need lots of help. Here are some suggestions:
+
 1. Join our weekly chats in the #wptv channel in [Making WordPress Slack](https://make.wordpress.org/chat/) at 17:00 UTC
 
 1. Check out our spreadsheet of the videos we need to get produced or obtained [here](https://docs.google.com/spreadsheets/d/1HBymP8tsoxyV0beKbFhHIX7bbLsipaNbl-xINs41lG8/edit#gid=0).
