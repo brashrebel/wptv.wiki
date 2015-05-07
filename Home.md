@@ -1,4 +1,4 @@
-# Welcome to the WPTV wiki!
+# Welcome to the WPTV Plugin wiki!
 
 ***
 ## Intro
